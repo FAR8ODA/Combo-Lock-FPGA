@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="620" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="280" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">4×4 Matrix Keypad</text>
+  <text x="280" y="76" text-anchor="middle" font-size="14" fill="#64748b">label = printed key &#160;&#160;·&#160;&#160; chip = key_code[3:0] (hex)</text>
+
+  <!-- keys: grid of 4 rows x 4 cols -->
+  <!-- row 0 -->
+  <g>
+    <!-- 1 --><rect x="40"  y="110" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="95"  y="178" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">1</text><rect x="112" y="124" width="30" height="20" rx="6" fill="#dbeafe"/><text x="127" y="139" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">1</text>
+    <!-- 2 --><rect x="165" y="110" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="220" y="178" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">2</text><rect x="237" y="124" width="30" height="20" rx="6" fill="#dbeafe"/><text x="252" y="139" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">2</text>
+    <!-- 3 --><rect x="290" y="110" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="345" y="178" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">3</text><rect x="362" y="124" width="30" height="20" rx="6" fill="#dbeafe"/><text x="377" y="139" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">3</text>
+    <!-- A --><rect x="415" y="110" width="110" height="110" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="2"/><text x="470" y="178" text-anchor="middle" font-size="46" font-weight="700" fill="#94a3b8">A</text><rect x="487" y="124" width="30" height="20" rx="6" fill="#e2e8f0"/><text x="502" y="139" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">A</text>
+  </g>
+  <!-- row 1 -->
+  <g>
+    <rect x="40"  y="235" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="95"  y="303" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">4</text><rect x="112" y="249" width="30" height="20" rx="6" fill="#dbeafe"/><text x="127" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">4</text>
+    <rect x="165" y="235" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="220" y="303" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">5</text><rect x="237" y="249" width="30" height="20" rx="6" fill="#dbeafe"/><text x="252" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">5</text>
+    <rect x="290" y="235" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="345" y="303" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">6</text><rect x="362" y="249" width="30" height="20" rx="6" fill="#dbeafe"/><text x="377" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">6</text>
+    <rect x="415" y="235" width="110" height="110" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="2"/><text x="470" y="303" text-anchor="middle" font-size="46" font-weight="700" fill="#94a3b8">B</text><rect x="487" y="249" width="30" height="20" rx="6" fill="#e2e8f0"/><text x="502" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">B</text>
+  </g>
+  <!-- row 2 -->
+  <g>
+    <rect x="40"  y="360" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="95"  y="428" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">7</text><rect x="112" y="374" width="30" height="20" rx="6" fill="#dbeafe"/><text x="127" y="389" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">7</text>
+    <rect x="165" y="360" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="220" y="428" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">8</text><rect x="237" y="374" width="30" height="20" rx="6" fill="#dbeafe"/><text x="252" y="389" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">8</text>
+    <rect x="290" y="360" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="345" y="428" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">9</text><rect x="362" y="374" width="30" height="20" rx="6" fill="#dbeafe"/><text x="377" y="389" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">9</text>
+    <rect x="415" y="360" width="110" height="110" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="2"/><text x="470" y="428" text-anchor="middle" font-size="46" font-weight="700" fill="#94a3b8">C</text><rect x="487" y="374" width="30" height="20" rx="6" fill="#e2e8f0"/><text x="502" y="389" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">C</text>
+  </g>
+  <!-- row 3 : * 0 # D  (special keys highlighted) -->
+  <g>
+    <rect x="40"  y="485" width="110" height="110" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/><text x="95"  y="553" text-anchor="middle" font-size="46" font-weight="700" fill="#b45309">*</text><rect x="108" y="499" width="34" height="20" rx="6" fill="#f59e0b"/><text x="125" y="514" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">F</text>
+    <rect x="165" y="485" width="110" height="110" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="220" y="553" text-anchor="middle" font-size="46" font-weight="700" fill="#0f172a">0</text><rect x="237" y="499" width="30" height="20" rx="6" fill="#dbeafe"/><text x="252" y="514" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">0</text>
+    <rect x="290" y="485" width="110" height="110" rx="14" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2.5"/><text x="345" y="553" text-anchor="middle" font-size="46" font-weight="700" fill="#6d28d9">#</text><rect x="362" y="499" width="34" height="20" rx="6" fill="#7c3aed"/><text x="379" y="514" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
+    <rect x="415" y="485" width="110" height="110" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="2"/><text x="470" y="553" text-anchor="middle" font-size="46" font-weight="700" fill="#94a3b8">D</text><rect x="487" y="499" width="30" height="20" rx="6" fill="#e2e8f0"/><text x="502" y="514" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">D</text>
+  </g>
+</svg>

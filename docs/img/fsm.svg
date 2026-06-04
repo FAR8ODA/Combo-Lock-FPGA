@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="480" viewBox="0 0 940 480" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="940" height="480" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="470" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Combination-lock FSM</text>
+  <text x="470" y="58" text-anchor="middle" font-size="13" fill="#64748b">key_code: 0x0–0x9 = digit · 0xE = #(commit) · 0xF = *(cancel)</text>
+
+  <defs>
+    <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- ===== states ===== -->
+  <!-- S_SHOW -->
+  <circle cx="300" cy="280" r="84" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+  <text x="300" y="272" text-anchor="middle" font-size="24" font-weight="700" fill="#1e3a8a">S_SHOW</text>
+  <text x="300" y="296" text-anchor="middle" font-size="12.5" fill="#475569">idle · shows</text>
+  <text x="300" y="313" text-anchor="middle" font-size="12.5" fill="#475569">OPEn / LOCHED</text>
+
+  <!-- S_ENTER -->
+  <circle cx="640" cy="280" r="84" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="640" y="276" text-anchor="middle" font-size="24" font-weight="700" fill="#5b21b6">S_ENTER</text>
+  <text x="640" y="300" text-anchor="middle" font-size="12.5" fill="#475569">typing the code</text>
+
+  <!-- ===== reset entry ===== -->
+  <circle cx="128" cy="280" r="5" fill="#475569"/>
+  <line x1="133" y1="280" x2="210" y2="280" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="172" y="270" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">reset</text>
+
+  <!-- ===== SHOW -> ENTER (top arc) ===== -->
+  <path d="M376,242 C430,200 510,200 564,242" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="470" y="190" text-anchor="middle" font-size="13.5" font-weight="600" fill="#0f172a">first digit pressed</text>
+  <text x="470" y="207" text-anchor="middle" font-size="12" fill="#64748b">(key_code ≠ *, #)</text>
+
+  <!-- ===== ENTER -> SHOW (bottom arc) ===== -->
+  <path d="M564,318 C510,360 430,360 376,318" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="470" y="382" text-anchor="middle" font-size="13.5" font-weight="600" fill="#0f172a"># pressed → commit</text>
+  <text x="470" y="399" text-anchor="middle" font-size="12" fill="#64748b">6 digits: program / unlock / reject · then clear</text>
+
+  <!-- ===== SHOW self-loop (top) ===== -->
+  <path d="M278,204 C256,118 344,118 322,204" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="300" y="104" text-anchor="middle" font-size="12" fill="#64748b">* or # → ignored</text>
+
+  <!-- ===== ENTER self-loop (top) ===== -->
+  <path d="M618,204 C596,114 684,114 662,204" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="640" y="92" text-anchor="middle" font-size="12" fill="#64748b">digit → shift into entry (≤ 6)</text>
+  <text x="640" y="109" text-anchor="middle" font-size="12" fill="#64748b">* → clear entry</text>
+
+  <!-- ===== legend: commit detail ===== -->
+  <rect x="690" y="386" width="232" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="704" y="406" font-size="11.5" font-weight="700" fill="#334155">On #  with a full 6-digit entry:</text>
+  <text x="704" y="424" font-size="11" fill="#475569">• not yet set → store secret, lock</text>
+  <text x="704" y="440" font-size="11" fill="#475569">• locked &amp; match → unlock</text>
+  <text x="704" y="456" font-size="11" fill="#475569">• locked &amp; no match → stay locked</text>
+</svg>

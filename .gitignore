@@ -1,0 +1,28 @@
+# Icarus / simulation
+build/
+*.vcd
+*.out
+sim
+
+# Intel Quartus build artifacts
+db/
+incremental_db/
+output_files/
+.qsys_edit/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.sld
+*.bak
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
